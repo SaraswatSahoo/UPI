@@ -4,12 +4,14 @@ import Signin from "../pages/Signin";
 import Dashboard from "../pages/Dashboard";
 import SendMoney from "../pages/SendMoney";
 import "./App.css";
+import HomePage from "../pages/HomePage";
 
 function App() {
   return (
     <>
       <BrowserRouter>
         <Routes>
+          <Route path="/" element={<HomePage />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/signin" element={<Signin />} />
           <Route path="/dashboard" element={<Dashboard />} />
